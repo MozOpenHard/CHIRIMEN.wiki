@@ -10,7 +10,7 @@ To learn more Chirimen project, Please visit the [MozOpenHardware][website].
 |----------------------------|---------------------------------|-------------------------------|---------------------------|
 | [img] |[img]  |[img]  | [img] |
 | [[About Chirimen|About]] | [[Contribute|Contribute]]       | [[Setup Guide|Setup]] | [[Technical Documentation|Technical-Specs]]|
-| Introducing Chirimen | How to contribute to Chirimen | A step-by-step guide to running Chirimen | Technical documentation and hacks |
+| Overview of Chirimen | Learn how to contribute to Chirimen | A step-by-step guide to running Chirimen | Technical documentation and hacks |
 
 
 
