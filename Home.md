@@ -6,11 +6,15 @@ To learn more Chirimen project, Please visit the [MozOpenHardware][website].
 
 ## Quick navigation
 
-
+| About Chirimen             | Project & Community              | Setup Guide          | Technical Documentation                  |
+|----------------------------|---------------------------------|-------------------------------|---------------------------|
+| [img] |[img]  |[img]  | [img] |
+| [[About Chirimen|chirimen-overview]] | [[Contribute|Chirimen-contribution-guide]]       | [[Setup Guide|Setting-up-Chirimen]] | [[Technical Documentation|Chirimen-technical-documentation]]|
+| Introducing Chirimen | How to contribute to Chirimen | A step-by-step guide to running Chirimen | Technical documentation and hacks |
 
 
 
 ## Questions or need help?
-
-
+Check out the [[Contact]] page to get in touch with us.
+ 
 [website]: http://mozopenhard.mozillafactory.org/
