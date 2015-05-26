@@ -6,7 +6,7 @@ To learn more Chirimen project, Please visit the [MozOpenHardware][website].
 
 ## Quick navigation
 
-| About Chirimen             | Project & Community              | Setup Guide          | Technical Documentation                  |
+| About Chirimen             | Contribute            | Getting Started          | Technical Documentation                  |
 |----------------------------|---------------------------------|-------------------------------|---------------------------|
 | [img] |[img]  |[img]  | [img] |
 | [[About Chirimen|About]] | [[Contribute|Contribute]]       | [[Setup Guide|Setup]] | [[Technical Documentation|Technical-Specs]]|
