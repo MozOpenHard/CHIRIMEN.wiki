@@ -2,7 +2,7 @@
 
 *Chirimen* is a traditional Japanese silk weaving technique. It is used to make kimono and decorative handicrafts. 
 
-To learn more Chirimen project, Please visit the [MozOpenHardware][website].
+To learn more Chirimen project, Please visit the [mozopenhard.mozillafactory.org][website].
 
 ## Quick navigation
 
