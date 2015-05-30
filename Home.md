@@ -15,6 +15,6 @@ To learn more Chirimen project, Please visit the [mozopenhard.mozillafactory.org
 
 
 ## Questions or need help?
-Check out the [[Contact]] page to get in touch with us.
+Check out the [contact](Contact) page to get in touch with us.
  
 [website]: http://mozopenhard.mozillafactory.org/
