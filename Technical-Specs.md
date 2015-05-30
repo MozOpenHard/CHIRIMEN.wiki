@@ -1,4 +1,7 @@
-### Hardware Specs (Outline)
+## Overview 
+
+
+## Summary 
 |  |  |
 |:-----------|------------:
 | SoC       | RK3066  |
@@ -14,3 +17,19 @@
 | Audio | analog stereo IN x 1 / OUT x 1 |
 | PWM | 1 |
 | Analog | IN x 1 |
+
+## Power 
+
+## Memory 
+
+## Input and Output
+
+## Pinout 
+
+## Communication
+
+## Programming
+
+## Reset 
+
+## Physical Characteristics
