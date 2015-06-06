@@ -8,6 +8,10 @@ To learn more Chirimen project, Please visit the [mozopenhard.mozillafactory.org
 
 | [[About Chirimen|About]]            | [[Contribute|Contribute]]            | [[Getting Started|Setup]]          | [[Technical Documentation|Technical-Specs]]                  |
 |----------------------------|---------------------------------|-------------------------------|---------------------------|
+<<<<<<< HEAD
+=======
+| [[About Chirimen|About]] | [[Contribute|Contribute]]       | [[Setup Guide|Setup]] | [[Technical Documentation|Technical-Specs]]|
+>>>>>>> df5696188f7e65fd0083c5b56bbf02cba4106079
 | Overview of Chirimen | Learn how to contribute to Chirimen | A step-by-step guide to running Chirimen | Technical documentation and hacks |
 
 
