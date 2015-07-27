@@ -1,1 +1,1 @@
-*
+[[Home]]  *|* [[About]] *|* [[Contribute]] *|* [[Setup]] *|* [[Techical Docs|Technical-Specs]]
