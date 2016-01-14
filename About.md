@@ -6,7 +6,7 @@ developers to program using web technologies.
 The name 'Chirimen' is derived from traditional Japanese silk weaving techique. The Chirimen board
 connect Web and various sensors in a seamless weave akin to the weave pattern of the Chirim fabric.
 
-The product is designed by [MozillaFactory.org](http://mozopenhard.mozillafactory.org/) in Japan. Plans are underway for mass production with Kickstarter project at the end of the 2015.
+The product is designed by [MozillaFactory.org](http://mozopenhard.mozillafactory.org/) in Japan.
 
 Learn more about interesting projects built with Chirimen.
 
