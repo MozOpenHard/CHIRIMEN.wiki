@@ -3,12 +3,4 @@ Here are different ways to get in touch with us.
 ## Website 
 <http://mozopenhard.mozillafactory.org/>
 
-## Twitter
-@MozOpenHard 
-<https://twitter.com/MozOpenHard>
-
-## Facebook Community 
-<https://www.facebook.com/groups/305208196333685/?pnref=lhc> 
-
-## Mailinglist 
-<https://groups.google.com/forum/?hl=ja#!forum/mozopenhard>
+See [MozOpenHard Link page](http://mozopenhard.mozillafactory.org/post/113863160942/mozopenhard-links) for more info.
