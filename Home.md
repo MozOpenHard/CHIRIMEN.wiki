@@ -1,4 +1,4 @@
-**CHIRIMEN** board is designed for Web developers to MAKE Real things that are connected to the Web. The chirimen is powered by Firefox OS and uses GPIO/I2C WebAPIs to control devices using web technologies.  
+**CHIRIMEN** is designed for Web developers to MAKE Real things that are connected to the Web. The CHIRIMEN is powered by Boot to Gecko and uses GPIO/I2C WebAPIs to control devices using web technologies.  
 
 [[/images/chirimen.jpg]]
 
