@@ -1,4 +1,4 @@
-Chirimen is an open-source Internet of Things (IoT) platform powered by Firefox OS. The Chirimen board is designed to provide an innovative platform for developing Internet of Things (IoT) applications using web technologies.
+Chirimen is an open-source Internet of Things (IoT) platform powered by Boot to Gecko. The Chirimen board is designed to provide an innovative platform for developing Internet of Things (IoT) applications using web technologies.
 
 The board features XX GPIO (general purpose input/output) pins that could be used to connect and program physical components like buttons, LEDS, sensors and even other devices. The new GPIO Web APIs will enable
 developers to program using web technologies.
