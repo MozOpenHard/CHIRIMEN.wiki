@@ -5,7 +5,7 @@
 ```
 $ git clone https://github.com/MozOpenHard/B2G.git
 $ cd B2G
-$ BRANCH=mozopenhard-v2.5-no_seccomp ./config.sh chirimen
+$ ./config.sh chirimen
 $ ./build.sh
 ```
 
